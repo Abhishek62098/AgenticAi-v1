@@ -1,0 +1,7 @@
+chromadb
+pypdf
+langchain 
+langchain-ollama
+langgraph
+sentence_transformers
+ddgs
